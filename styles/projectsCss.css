@@ -1,0 +1,58 @@
+* {
+	font-family: 'Noto Sans KR', sans-serif;
+}
+
+.python {
+  display: block;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  background: url(../pictures/python.png) no-repeat;
+  width: 200px; /* Width of new image */
+  height: 82px; /* Height of new image */
+  padding-left: 200px;/* Equal to width of new image */
+	border: black 3px solid;
+	border-radius: 5px;
+}
+
+.html{
+  display: block;
+  -moz-box-sizing: border-box;
+  box-sizing: border-box;
+  background: url(../pictures/html.png) no-repeat;
+  width: 200px; /* Width of new image */
+  height: 82px; /* Height of new image */
+  padding-left: 200px;/* Equal to width of new image */
+	border: black 3px solid;
+	border-radius: 5px;
+}
+
+.button {
+	background-color: white; 
+  color: black; 
+  border: 2px solid #008CBA;
+	transition-duration: 0.3s;
+	border-radius: 5%;
+	height: auto;
+	width: 206px;
+}
+
+.button:hover {
+	background-color: #008CBA;
+  color: white;
+	box-shadow: 10px 10px 5px grey;
+	cursor: pointer;
+}
+
+.text {
+	text-align: center;
+	margin: auto;
+	vertical-align: middle;
+}
+
+.flexbox {
+	display: flex;
+	flex-flow: wrap row;
+	justify-content: space-evenly;
+	align-content: flex-start;
+	margin-top: 20px;
+}

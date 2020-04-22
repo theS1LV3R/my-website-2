@@ -1,0 +1,11 @@
+.code {
+	display: block;
+	margin-left: auto;
+	margin-right: auto;
+	border: 3px solid black;
+	border-radius: 3px;
+}
+
+.text {
+	text-align: center;
+}
